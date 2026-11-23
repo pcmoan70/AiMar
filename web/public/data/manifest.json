@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-11-16T12:45:16.317Z",
+  "retrieved": "2026-11-23T14:37:50.566Z",
   "sources": [
     {
       "file": "localities.geojson",
@@ -26,16 +26,16 @@
       "url": "https://gis.fiskeridir.no/server/rest/services/fiskeridirWMS/MapServer/5",
       "license": "NLOD 2.0",
       "featureCount": 2950,
-      "retrieved": "2026-11-16T12:51:00.516Z"
+      "retrieved": "2026-11-23T14:43:02.766Z"
     },
     {
       "file": "applications.geojson",
       "organisation": "Fiskeridirektoratet",
-      "dataset": "Aquaculture applications under processing: application points (+ 0 from the public application list, 966 rows; 286 enriched from the application API)",
+      "dataset": "Aquaculture applications under processing: application points (+ 0 from the public application list, 968 rows; 288 enriched from the application API)",
       "url": "https://gis.fiskeridir.no/server/rest/services/fiskeridirWMS_akva/MapServer + https://www.fiskeridir.no/akvakultur/akvakultursoknader/_/service/no.fiskeridir/aqua-download-list?format=csv + https://api.fiskeridir.no/aqua-portal-api-public/api/v1",
       "license": "NLOD 2.0",
-      "featureCount": 286,
-      "retrieved": "2026-11-16T12:53:46.412Z"
+      "featureCount": 288,
+      "retrieved": "2026-11-23T14:45:26.022Z"
     },
     {
       "file": "application_areas.geojson",
@@ -43,8 +43,8 @@
       "dataset": "Aquaculture applications under processing: applied-for areas",
       "url": "https://gis.fiskeridir.no/server/rest/services/fiskeridirWMS_akva/MapServer",
       "license": "NLOD 2.0",
-      "featureCount": 262,
-      "retrieved": "2026-11-16T12:53:46.413Z"
+      "featureCount": 265,
+      "retrieved": "2026-11-23T14:45:26.022Z"
     },
     {
       "file": "application_anchors.geojson",
@@ -52,8 +52,8 @@
       "dataset": "Aquaculture applications under processing: applied-for anchor points",
       "url": "https://gis.fiskeridir.no/server/rest/services/fiskeridirWMS_akva/MapServer",
       "license": "NLOD 2.0",
-      "featureCount": 3426,
-      "retrieved": "2026-11-16T12:53:46.413Z"
+      "featureCount": 3472,
+      "retrieved": "2026-11-23T14:45:26.022Z"
     },
     {
       "file": "hearings.geojson",
@@ -61,8 +61,8 @@
       "dataset": "Aquaculture applications announced for public inspection, with deadline for remarks",
       "url": "https://norsk.lysingsblad.no/nb/kunngjeringar/andre-kunngjeringar",
       "license": "Public announcements, Lov om Norsk lysingsblad",
-      "featureCount": 35,
-      "retrieved": "2026-11-16T12:54:01.802Z"
+      "featureCount": 37,
+      "retrieved": "2026-11-23T14:45:37.760Z"
     },
     {
       "file": "cases.json",
@@ -70,17 +70,17 @@
       "dataset": "Public-record journal entries on aquaculture cases matched to localities (2010-01-01 onwards)",
       "url": "https://api.einnsyn.no/search?query=akvakultur",
       "license": "NLOD 2.0",
-      "featureCount": 149919,
-      "retrieved": "2026-11-16T13:07:06.939Z"
+      "featureCount": 151461,
+      "retrieved": "2026-11-23T15:01:30.156Z"
     },
     {
       "file": "fishhealth.json",
       "organisation": "BarentsWatch",
-      "dataset": "Fish health: weekly lice, treatments, fallow, PD/ILA (2012-01 to 2026-46)",
+      "dataset": "Fish health: weekly lice, treatments, fallow, PD/ILA (2012-01 to 2026-47)",
       "url": "https://www.barentswatch.no/bwapi/v1/geodata/fishhealth/locality/{year}/{week}",
       "license": "NLOD 2.0",
-      "featureCount": 2713,
-      "retrieved": "2026-11-16T18:10:33.942Z"
+      "featureCount": 2714,
+      "retrieved": "2026-11-23T20:23:36.464Z"
     }
   ]
 }
